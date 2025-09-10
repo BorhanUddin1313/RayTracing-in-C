@@ -12,6 +12,10 @@
 //  - Configurable image size / samples / max depth via CLI
 //
 // This follows the spirit of "Ray Tracing in One Weekend" but written from scratch in C.
+//Needs to have a Lib.
+//Raytracing API needed for it to run on arch and linux
+//demo comple
+:ted
 
 #include <stdio.h>
 #include <stdlib.h>
